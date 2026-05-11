@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "skills": {
+    "mixin-architecture": {
+      "source": "LixvYang/mixin-skills",
+      "sourceType": "github",
+      "skillPath": "skills/mixin-architecture/SKILL.md",
+      "computedHash": "e2008699cf1c1e9e78064597f38729523b850891e3f2423d16f519523a5e9c96"
+    },
+    "mixin-bot": {
+      "source": "LixvYang/mixin-skills",
+      "sourceType": "github",
+      "skillPath": "skills/mixin-bot/SKILL.md",
+      "computedHash": "93fb84f36eaaf9fcd7cb993a915c6fe544ab46e1d0094d045f01bb06dd805b02"
+    },
+    "mixin-computer": {
+      "source": "LixvYang/mixin-skills",
+      "sourceType": "github",
+      "skillPath": "skills/mixin-computer/SKILL.md",
+      "computedHash": "6f2ee9bd19ec693919951d85bf9ae2ef2fad3009367be6a9bddccb8a8cda5f71"
+    },
+    "mixin-mtg-multisig": {
+      "source": "LixvYang/mixin-skills",
+      "sourceType": "github",
+      "skillPath": "skills/mixin-mtg-multisig/SKILL.md",
+      "computedHash": "bbba2ecc5d85d2f03383ec49c0c872ab2dc7b11147867599ba7f612457428362"
+    },
+    "mixin-oauth": {
+      "source": "LixvYang/mixin-skills",
+      "sourceType": "github",
+      "skillPath": "skills/mixin-oauth/SKILL.md",
+      "computedHash": "899c99839ff9be544a663d7cef6145c50e13726b0295dc125b42b55f1209b5a5"
+    },
+    "mixin-safe": {
+      "source": "LixvYang/mixin-skills",
+      "sourceType": "github",
+      "skillPath": "skills/mixin-safe/SKILL.md",
+      "computedHash": "276f7fd797e0b6646ab54c30a7466cbfb47541b4ca3474bfa6f56ef94b21c4c9"
+    }
+  }
+}
