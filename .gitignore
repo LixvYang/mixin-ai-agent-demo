@@ -1,0 +1,4 @@
+node_modules/
+keystore.json
+*.local.json
+.DS_Store
